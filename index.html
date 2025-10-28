@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Choose The Spooky Flavor</title>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="countdown-timer" id="countdownTimer">
+            <div class="countdown-timer-title">🎃 Time left until Halloween 🎃</div>
+            <div class="countdown-numbers">
+                <div class="time-unit">
+                    <div class="time-value" id="days">00</div>
+                    <div class="time-label">Days</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="hours">00</div>
+                    <div class="time-label">hours</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="minutes">00</div>
+                    <div class="time-label">Minutes</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="seconds">00</div>
+                    <div class="time-label">Seconds</div>
+                </div>
+            </div>
+        </div>
+        <h1>Choose The<br>Spooky Flavor</h1>
+        <a href="#productsGrid"><button class="cta-button">Explore Recipes</button></a>
+    </section>
+
+    <!-- Navigation Bar -->
+    <nav class="nav-bar">
+        <div class="nav-item">
+            <div class="nav-icon"></div>
+            <span>Cookies</span>
+        </div>
+        <div class="nav-item">
+            <div class="nav-icon"></div>
+            <span>Donuts</span>
+        </div>
+        <div class="nav-item">
+            <div class="nav-icon"></div>
+            <span>Pizzas</span>
+        </div>
+        <div class="nav-item">
+            <div class="nav-icon"></div>
+            <span>Witch</span>
+        </div>
+        <div class="nav-item">
+            <div class="nav-icon"></div>
+            <span>Frankenstein</span>
+        </div>
+    </nav>
+
+    <!-- Featured Recipe Section -->
+    <section class="featured-section">
+        <div class="featured-image">
+            <img src="Assets/ChefeAbobora.png" alt="">
+        </div>
+        <div class="featured-content">
+            <h2>Magical & frightfully<br> tasty recipes</h2>
+            <div class="button-group">
+                <button class="badge"><img src="Assets/Skull.png" alt=""> Enchanted Recipes</button>
+                <button class="badge"><img src="Assets/Skull.png" alt=""> Trick or Treat Dishes</button>
+            </div>
+            <p class="textSmall">Our kitchen brews delights that haunt your taste buds—in the best way.</p>
+            <p class="textLarge">Discover frightfully delicious recipes like ghost cupcakes, colorful potions, and enchanted dishes. Each recipe is witch-tested and monster-approved. Get ready to turn your kitchen into a bubbling cauldron of creativity!</p>
+            <span class="line"></span>
+            <div class="btns">
+                <a href="#productsGrid"><button class="btn-primary">Explore Recipes</button></a>
+            </div>
+            
+        </div>
+        
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <h2>Discover the Magical Flavors <br>of Halloween</h2>
+        <div id="productsGrid" class="products-grid"></div>
+    </section>
+
+    <!-- Modal de Receita -->
+    <div id="recipeModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="close">&times;</span>
+                <h2 id="modalTitle"></h2>
+            </div>
+            <div class="modal-body">
+                <div class="recipe-image" id="modalImage"></div>
+
+                <div class="recipe-info" id="recipeInfo"></div>
+
+                <div class="recipe-section">
+                    <h3>Ingredientes</h3>
+                    <ul class="ingredients-list" id="ingredientsList"></ul>
+                </div>
+
+                <div class="recipe-section" id="toppingSection" style="display: none;">
+                    <h3 id="toppingTitle"></h3>
+                    <ul class="ingredients-list" id="toppingList"></ul>
+                </div>
+
+                <div class="recipe-section">
+                    <h3>Modo de Preparo</h3>
+                    <ul class="steps-list" id="stepsList"></ul>
+                </div>
+
+                <div class="recipe-section">
+                    <h3>Dicas Especiais</h3>
+                    <ul class="ingredients-list" id="tipsList"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="Script.js"></script>
+</body>
+</html>
